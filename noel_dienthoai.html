@@ -10,7 +10,7 @@
 :root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html,body{height:100%;margin:0;background:#0d0a10}
 body{overflow:hidden}
-#stage{position:fixed;inset:0;overflow:hidden;background:#222 url(@@PHOTO@@) 50% 28%/cover no-repeat}
+#stage{position:fixed;inset:0;overflow:hidden;background:#222 url(https://media.istockphoto.com/id/1201236816/vi/anh/tuy%E1%BA%BFt-r%C6%A1i-th%E1%BB%B1c-s%E1%BB%B1-tr%C3%AAn-n%E1%BB%81n-%C4%91en-%C4%91%E1%BB%83-s%E1%BB%AD-d%E1%BB%A5ng-l%C3%A0m-l%E1%BB%9Bp-k%E1%BA%BFt-c%E1%BA%A5u-trong-thi%E1%BA%BFt-k%E1%BA%BF-%E1%BA%A3nh.jpg?s=612x612&w=0&k=20&c=opu0o6aytJOnf8HtrGmNATTYKXMOv284EWQ63hkCeVk=) 50% 28%/cover no-repeat}
 #tint,#gl,#veil{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #gl{display:block}
 #veil{background:repeating-linear-gradient(90deg,rgba(255,247,252,.62) 0 22px,rgba(232,222,244,.4) 22px 44px);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);animation:veil 4s cubic-bezier(.3,.1,.4,1) forwards}
@@ -206,10 +206,10 @@ const signCanvas=mkCanvas(1024,256),signTex=tex(signCanvas);
 function drawSign(){const c=signCanvas,g=c.getContext("2d");g.clearRect(0,0,1024,256);
  g.font="700 150px 'Dancing Script','Segoe Script','Brush Script MT','Apple Chancery',cursive";g.textAlign="center";g.textBaseline="middle";
  for(const[b,col]of[[44,"rgba(255,140,200,.9)"],[20,"rgba(255,190,220,.9)"],[0,"#fff"]]){g.shadowColor="rgba(255,150,205,1)";g.shadowBlur=b;
-  g.fillStyle=col==="#fff"?(()=>{const gr=g.createLinearGradient(0,60,0,200);gr.addColorStop(0,"#fff");gr.addColorStop(1,"#ffd1e6");return gr})():col;g.fillText("TÊN MUỐN GHI",512,134)}
+  g.fillStyle=col==="#fff"?(()=>{const gr=g.createLinearGradient(0,60,0,200);gr.addColorStop(0,"#fff");gr.addColorStop(1,"#ffd1e6");return gr})():col;g.fillText("Phong Húiiiii",512,134)}
  signTex.needsUpdate=true}
 drawSign();
-if(document.fonts&&document.fonts.load)document.fonts.load("700 100px 'Dancing Script'","TÊN MUỐN GHI").then(drawSign).catch(()=>{});
+if(document.fonts&&document.fonts.load)document.fonts.load("700 100px 'Dancing Script'","Phong Húiiii").then(drawSign).catch(()=>{});
 const sign=(()=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(3.0,.75),new THREE.MeshBasicMaterial({map:signTex,transparent:true,depthWrite:false,toneMapped:false}));m.position.set(0,2.35,profileR(2.35)+.55);world.add(m);return m})();
 
 
