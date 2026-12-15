@@ -45,7 +45,7 @@ const scene=new THREE.Scene();
 scene.fog=new THREE.FogExp2(0x8fa4c4,0);
 const camera=new THREE.PerspectiveCamera(46,W/H,.5,120);
 const CAM_TARGET=new THREE.Vector3(0,2.1,0);
-let VW=W,VH=H,CAMD=24,SPX=9,snowN=5200,crN=420,rainN=3600;
+let VW=W,VH=H,CAMD=24,SPX=9,snowN=5200,crN=420,rainN=0;
 const HT=Math.tan(23*Math.PI/180);
 function fit(){
  const w=Math.max(1,Math.floor(innerWidth)),h=Math.max(1,Math.floor(innerHeight)),a=w/h;
